@@ -6,7 +6,7 @@
 
 ## 結果
 5位/80チーム　入賞
-**[<a href="[https://openreview.net/pdf?id=FRzCIlkM7I](https://dl.acm.org/doi/10.1145/3849738.3858660)">Paper Page</a>]**
+**[<a href="https://dl.acm.org/doi/10.1145/3849738.3858660">Paper Page</a>]**
 
 ## 概要
 
