@@ -6,6 +6,7 @@
 
 ## 結果
 5位/80チーム　入賞
+**[<a href="[https://openreview.net/pdf?id=FRzCIlkM7I](https://dl.acm.org/doi/10.1145/3849738.3858660)">Paper Page</a>]**
 
 ## 概要
 
@@ -65,8 +66,7 @@ data/
     └── weather/weather.csv                 気象庁観測所ごとの日降水量・最深積雪
 ```
 
-- 前処理済みCSVは、石川県の被害情報・人口・世帯数・避難所一覧・気象庁データなどの公開資料から作ったものです。作成コードは公開していません。
-- 公式validatorを使う場合は `src/evaluation/humob2026_validator.py` に置いてください（git 管理外）。
+- 前処理済みCSVは、石川県の被害情報・人口・世帯数・避難所一覧・気象庁データなどの公開資料から作ったものです。
 
 ## 使い方
 
@@ -75,22 +75,8 @@ data/
 ```bash
 python3 src/main.py --validate        # ローカル検証（CV14日を学習から外して学習・採点）
 python3 src/main.py --submit          # 全観測日で学習し、テスト58日の提出ファイルを生成
-python3 src/main.py --inspect         # 設定と学習データの概要を表示するだけ（ファイルを書かない）
-python3 src/main.py --check [PATH]    # 既存の提出ファイルを公式validatorで検査
 ```
-
 ローカル検証には、テスト期間を前後から挟む14日を使います（2024-01-25〜01-31、2024-04-01〜04-07）。
-
-## 出力
-
-すべて `experiments_final/` に書き出します。
-
-| ファイル | 作るモード | 内容 |
-|---|---|---|
-| `outputs/submission.tsv` | `--submit` | 提出ファイル（58日分。git 管理外） |
-| `metrics.json` | `--validate` | 検証スコア（14日・1月・4月）、5成分の収束診断、設定 |
-| `outputs/validation_{jan,apr}.tsv` | `--validate` | CV期間の予測（git 管理外） |
-| `.log` | `--validate`・`--submit` | 実行ごとの stage・所要時間・結果（追記のみ。git 管理外） |
 
 ## ディレクトリ構成
 
