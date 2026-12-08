@@ -23,7 +23,7 @@
   </tr>
 </table>
 
-Team `033_ycu_ai_lab` · **7.0% improvement** over the official baseline score of 0.2261
+Team `033_ycu_ai_lab` · **5th of 80 teams (Prize Winner)** · **7.0% improvement** over the official baseline score of 0.2261
 
 </div>
 
