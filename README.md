@@ -5,6 +5,7 @@
 **Human Mobility OD Matrix Prediction after the 2024 Noto Peninsula Earthquake**
 
 [![Paper Page](https://img.shields.io/badge/Paper_Page-ACM_DL-0085CA?style=for-the-badge)](https://dl.acm.org/doi/10.1145/3849738.3858660)
+[![Competition Page](https://img.shields.io/badge/Competition_Page-HuMob_2026-2E8B57?style=for-the-badge)](https://takayabe0505.github.io/humob-2026/)
 
 🔥 *A benchmark challenge for predicting how human mobility recovered after the 2024 Noto Peninsula Earthquake using origin-destination matrix prediction.*
 
